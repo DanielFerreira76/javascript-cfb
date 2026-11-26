@@ -1,2 +1,74 @@
-# javascript-cfb
-Curso de JavaScript doo CFBCursos
+# JavaScript — CFBCursos
+
+Repositório dedicado aos exercícios, exemplos e atividades desenvolvidos durante meus estudos de **JavaScript**, acompanhando o curso do canal [CFBCursos](https://www.youtube.com/@cfbcursos).
+
+O objetivo deste repositório é registrar minha evolução no aprendizado da linguagem, colocando em prática os conceitos apresentados nas aulas e desenvolvendo uma base sólida para a criação de aplicações web.
+
+## Sobre o curso
+
+O curso aborda os principais fundamentos da linguagem JavaScript, desde os conceitos iniciais até recursos que permitem desenvolver aplicações mais dinâmicas e interativas.
+
+### Conteúdos estudados
+
+**Fundamentos da linguagem**
+- Declaração de variáveis (`var`, `let` e `const`).
+- Tipos de dados.
+- Escopo de variáveis.
+- Strict Mode.
+- Operadores aritméticos, relacionais e lógicos.
+
+**Operadores e recursos da linguagem**
+- Incremento e decremento.
+- Operador ternário.
+- Operadores bitwise.
+- Operador `typeof`.
+- Operador spread (`...`).
+
+**Desenvolvimento com JavaScript**
+
+Conforme o avanço nas aulas, o repositório também reunirá exemplos e exercícios relacionados à manipulação de dados, estruturas da linguagem e desenvolvimento de aplicações.
+
+## Organização do repositório
+
+Os arquivos estão separados em diretórios identificados pelo número de cada aula, facilitando a consulta e o acompanhamento dos conteúdos estudados.
+
+```text
+javascript-cfb/
+│
+├── aula001/
+├── aula002/
+├── aula003/
+├── aula004/
+├── aula005/
+├── aula007/
+├── aula008/
+├── aula009/
+├── aula010/
+├── aula011/
+└── aula012/
+
+```
+
+## Tecnologias e ferramentas
+
+- **JavaScript:** linguagem utilizada nos estudos e exercícios.
+- **HTML5:** estruturação de páginas web.
+- **CSS3:** estilização de páginas web.
+- **Visual Studio Code:** editor de código.
+- **Git e GitHub:** versionamento e armazenamento dos arquivos.
+
+## Objetivo de aprendizado
+
+Este repositório faz parte da minha trajetória como estudante de Engenharia de Software e desenvolvedor em formação.
+
+Meu objetivo é compreender os fundamentos do JavaScript, desenvolver o raciocínio lógico e aprimorar minhas habilidades de programação, aplicando os conhecimentos adquiridos em exercícios e projetos próprios.
+
+O repositório será atualizado conforme avanço nas aulas e novos conteúdos são estudados.
+
+---
+
+**Desenvolvido por [Daniel Ferreira Vieira](https://github.com/DanielFerreira76)**
+
+*Estudante de Engenharia de Software | Desenvolvedor em formação*
+
+**Curso:** [CFBCursos — JavaScript](https://www.youtube.com/playlist?list=PLx4x_zx8csUg_AxxbVWHEyAJ6cBdsYc0T)
