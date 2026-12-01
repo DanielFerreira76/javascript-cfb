@@ -24,6 +24,11 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Operador `typeof`.
 - Operador spread (`...`).
 
+**Estruturas condicionais**
+- Estruturas `if`, `else` e `else if`.
+- Condições aninhadas.
+- Estrutura `switch case`.
+
 **Desenvolvimento com JavaScript**
 
 Conforme o avanço nas aulas, o repositório também reunirá exemplos e exercícios relacionados à manipulação de dados, estruturas da linguagem e desenvolvimento de aplicações.
@@ -45,7 +50,9 @@ javascript-cfb/
 ├── aula009/
 ├── aula010/
 ├── aula011/
-└── aula012/
+├── aula012/
+├── aula013/
+└── aula014/
 
 ```
 
