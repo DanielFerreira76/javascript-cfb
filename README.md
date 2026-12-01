@@ -29,6 +29,11 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Condições aninhadas.
 - Estrutura `switch case`.
 
+**Estruturas de repetição**
+- Conceito de loops e iterações.
+- Loops definidos e indefinidos.
+- Estrutura de repetição `for`.
+
 **Desenvolvimento com JavaScript**
 
 Conforme o avanço nas aulas, o repositório também reunirá exemplos e exercícios relacionados à manipulação de dados, estruturas da linguagem e desenvolvimento de aplicações.
@@ -52,7 +57,8 @@ javascript-cfb/
 ├── aula011/
 ├── aula012/
 ├── aula013/
-└── aula014/
+├── aula014/
+└── aula015/
 
 ```
 
