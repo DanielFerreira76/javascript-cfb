@@ -36,6 +36,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Variações do loop `for`: `for in` e `for of`.
 - Percorrimento de arrays e coleções.
 - Acesso a índices, propriedades e elementos de coleções.
+- Estrutura de repetição `while`.
 
 **Desenvolvimento com JavaScript**
 
