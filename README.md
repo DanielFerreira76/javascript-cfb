@@ -42,6 +42,11 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Declaração `break`.
 - Declaração `continue`.
 
+**Funções**
+- Declaração de funções utilizando `function`.
+- Chamada e execução de funções.
+- Funções aplicadas à manipulação do DOM.
+
 **Desenvolvimento com JavaScript**
 
 Conforme o avanço nas aulas, o repositório também reunirá exemplos e exercícios relacionados à manipulação de dados, estruturas da linguagem e desenvolvimento de aplicações.
@@ -69,7 +74,8 @@ javascript-cfb/
 ├── aula016/
 ├── aula017/
 ├── aula018/
-└── aula019/
+├── aula019/
+└── aula020/
 
 ```
 
