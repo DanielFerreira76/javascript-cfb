@@ -37,6 +37,8 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Percorrimento de arrays e coleções.
 - Acesso a índices, propriedades e elementos de coleções.
 - Estrutura de repetição `while`.
+- Estrutura de repetição `do while`.
+- Diferença entre `while` e `do while`.
 
 **Desenvolvimento com JavaScript**
 
@@ -48,7 +50,6 @@ Os arquivos estão separados em diretórios identificados pelo número de cada a
 
 ```text
 javascript-cfb/
-│
 ├── aula001/
 ├── aula002/
 ├── aula003/
@@ -64,7 +65,8 @@ javascript-cfb/
 ├── aula014/
 ├── aula015/
 ├── aula016/
-└── aula017/
+├── aula017/
+└── aula018/
 
 ```
 
