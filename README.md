@@ -35,10 +35,8 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Estrutura de repetição `for`.
 - Variações do loop `for`: `for in` e `for of`.
 - Percorrimento de arrays e coleções.
-- Acesso a índices, propriedades e elementos de coleções.
 - Estrutura de repetição `while`.
 - Estrutura de repetição `do while`.
-- Diferença entre `while` e `do while`.
 - Declaração `break`.
 - Declaração `continue`.
 
@@ -46,6 +44,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Declaração de funções utilizando `function`.
 - Chamada e execução de funções.
 - Funções aplicadas à manipulação do DOM.
+- Funções com retorno (`return`).
 
 **Desenvolvimento com JavaScript**
 
@@ -75,7 +74,8 @@ javascript-cfb/
 ├── aula017/
 ├── aula018/
 ├── aula019/
-└── aula020/
+├── aula020/
+└── aula021/
 
 ```
 
