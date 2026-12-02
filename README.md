@@ -39,6 +39,8 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Estrutura de repetição `while`.
 - Estrutura de repetição `do while`.
 - Diferença entre `while` e `do while`.
+- Declaração `break`.
+- Declaração `continue`.
 
 **Desenvolvimento com JavaScript**
 
@@ -66,7 +68,8 @@ javascript-cfb/
 ├── aula015/
 ├── aula016/
 ├── aula017/
-└── aula018/
+├── aula018/
+└── aula019/
 
 ```
 
