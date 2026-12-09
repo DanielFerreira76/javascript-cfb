@@ -46,6 +46,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Funções aplicadas à manipulação do DOM.
 - Funções com retorno (`return`).
 - Funções com passagem de parâmetros.
+- Funções com parâmetros REST.
 
 **Desenvolvimento com JavaScript**
 
@@ -77,7 +78,8 @@ javascript-cfb/
 ├── aula019/
 ├── aula020/
 ├── aula021/
-└── aula022/
+├── aula022/
+└── aula023/
 
 ```
 
