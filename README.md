@@ -49,6 +49,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Funções com parâmetros REST.
 - Funções anônimas.
 - Arrow functions (`=>`).
+- Funções aninhadas.
 
 **Desenvolvimento com JavaScript**
 
@@ -83,7 +84,8 @@ javascript-cfb/
 ├── aula022/
 ├── aula023/
 ├── aula024/
-└── aula025/
+├── aula025/
+└── aula026/
 
 ```
 
