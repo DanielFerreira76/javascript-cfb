@@ -85,7 +85,7 @@ javascript-cfb/
 ├── aula023/
 ├── aula024/
 ├── aula025/
-└── aula026/
+└── ...
 
 ```
 
