@@ -1,0 +1,9 @@
+function soma(...valores) {
+    let res = 0
+    for (let i of valores) {
+        res += i
+    }
+    return res
+}
+
+console.log(soma(6, 8, 22, 13, 154))
