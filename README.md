@@ -50,6 +50,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Funções anônimas.
 - Arrow functions (`=>`).
 - Funções aninhadas.
+- Funções geradoras.
 
 **Desenvolvimento com JavaScript**
 
