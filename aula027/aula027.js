@@ -4,13 +4,13 @@ function* cores() {
     yield 'Azul'
 }
 
-let itc = cores()
-console.log(itc.next().value)
-console.log(itc.next().value)
-console.log(itc.next().value)
-itc = cores()
-console.log(itc.next().value)
-console.log(itc.next().value)
+let cor = cores()
+console.log(cor.next().value)
+console.log(cor.next().value)
+console.log(cor.next().value)
+cor = cores()
+console.log(cor.next().value)
+console.log(cor.next().value)
 
 function* perguntas() {
     const nome = yield 'Qual é o seu nome?'
@@ -18,10 +18,10 @@ function* perguntas() {
     return `Seu nome é ${nome} e sua cor favorita é ${cor}`
 }
 
-const itr = perguntas()
-console.log(itr.next().value)
-console.log(itr.next('Daniel').value)
-console.log(itr.next('Verde').value)
+const pgt = perguntas()
+console.log(pgt.next().value)
+console.log(pgt.next('Daniel').value)
+console.log(pgt.next('Verde').value)
 
 function* contador() {
     let i = 1
@@ -33,7 +33,7 @@ function* contador() {
     }
 }
 
-const itp = contador()
-for (let c of itp) {
+const cont = contador()
+for (let c of cont) {
     console.log(c)
 }
