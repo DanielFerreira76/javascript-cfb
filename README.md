@@ -64,31 +64,32 @@ Os arquivos estão separados em diretórios identificados pelo número de cada a
 
 ```text
 javascript-cfb/
-├── aula001/
-├── aula002/
-├── aula003/
-├── aula004/
-├── aula005/
-├── aula007/
-├── aula008/
-├── aula009/
-├── aula010/
-├── aula011/
-├── aula012/
-├── aula013/
-├── aula014/
-├── aula015/
-├── aula016/
-├── aula017/
-├── aula018/
-├── aula019/
-├── aula020/
-├── aula021/
-├── aula022/
-├── aula023/
-├── aula024/
-├── aula025/
-└── ...
+└── aulas/
+    ├── aula001/
+    ├── aula002/
+    ├── aula003/
+    ├── aula004/
+    ├── aula005/
+    ├── aula007/
+    ├── aula008/
+    ├── aula009/
+    ├── aula010/
+    ├── aula011/
+    ├── aula012/
+    ├── aula013/
+    ├── aula014/
+    ├── aula015/
+    ├── aula016/
+    ├── aula017/
+    ├── aula018/
+    ├── aula019/
+    ├── aula020/
+    ├── aula021/
+    ├── aula022/
+    ├── aula023/
+    ├── aula024/
+    ├── aula025/
+    └── ...
 
 ```
 
