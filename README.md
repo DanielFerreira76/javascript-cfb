@@ -52,6 +52,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Funções aninhadas.
 - Funções geradoras.
 - Método `map` para percorrer e operar sobre elementos de coleções.
+- Operador `this`.
 
 **Desenvolvimento com JavaScript**
 
