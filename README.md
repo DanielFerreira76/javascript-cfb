@@ -58,6 +58,8 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Método `getElementById`.
 - Método `getElementsByTagName`.
 - Método `getElementsByClassName`.
+- Método `querySelector`.
+- Método `querySelectorAll`.
 
 **Desenvolvimento com JavaScript**
 
