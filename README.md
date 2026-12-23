@@ -54,7 +54,7 @@ O curso aborda os principais fundamentos da linguagem JavaScript, desde os conce
 - Método `map` para percorrer e operar sobre elementos de coleções.
 - Operador `this`.
 
-**DOM**
+**Manipulação dos elementos DOM**
 - Método `getElementById`.
 - Método `getElementsByTagName`.
 
