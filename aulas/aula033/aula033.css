@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+.curso {
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    border: 4px solid #888888;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px 0px;
+    cursor: pointer;
+}
+.curso:hover{
+    border-color: #690101;
+}
+.c1 {
+    background-color: #cccccc;
+    color: #444444;
+}
+.c2 {
+    color: #cccccc;
+    background-color: #444444;
+}
+.destaque {
+    background-color: darkseagreen !important;
+    color: #cccccc !important;
+    border-color: crimson !important;
+}
