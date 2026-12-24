@@ -19,5 +19,4 @@ if (energia >= 70) {
 } else {
     console.log("Ficar em casa")
 }
-
 console.log("Fim do programa")
